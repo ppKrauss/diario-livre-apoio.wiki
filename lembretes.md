@@ -11,15 +11,3 @@ Alguns  comerciais que organizam as informações dos Diários Oficiais:
 * https://digesto.com.br/servicos
 * .. 
 
-## Subsídios para as Notas Técnicas
-
-São **Notas Técnicas CGM-COLAB** da parceria formada entre a [CGM-SP](http://www.prefeitura.sp.gov.br/cidade/secretarias/controladoria_geral/) e o [COLAB-USP](http://colab.each.usp.br/).
-
-* _Nota Técnica CGM-COLAB-1_ - Identificadores públicos padronizados das separatas
-
-* _Nota Técnica CGM-COLAB-2_ - Requisitos e especificações formais do Diário Livre 
-
-   * [Diretrizes tecnológicas para o portal de transparência do município de São Paulo](https://docs.google.com/document/d/1EYWfgk-BqCoXD4OFpLSD9aOMe2bog7EtBLnfsx0VuJ4/) - GDoc de autoria do COLAB.
-
-   * [CONSULTA PÚBLICA: NOVO PORTAL DA TRANSPARÊNCIA](http://saopauloaberta.prefeitura.sp.gov.br/index.php/minuta/consulta-publica-novo-portal-da-transparencia/)
- 
