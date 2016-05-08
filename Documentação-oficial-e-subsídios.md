@@ -4,17 +4,35 @@ As _Notas Técnicas CGM-COLAB_ são uma iniciativa conjunta da [CGM-SP](http://w
 
 Por hora estão definidos os seguintes títulos:
 
-* _Nota Técnica CGM-COLAB-01_ - Caracterização e extração das separatas do DOM-SP, Peter e Guilherme.
-* _Nota Técnica CGM-COLAB-02_ - Identificadores públicos padronizados das separatas, Peter e Guilherme.
-* _Nota Técnica CGM-COLAB-03_ - Requisitos e especificações formais do Diário Livre, Andrés?  Em avaliação se alguém terá tempo de redigir.
+* _Nota Técnica CGM-COLAB-01_ - **Caracterização e extração das separatas do DOM-SP**, Peter e Guilherme.
+* _Nota Técnica CGM-COLAB-02_ - **Identificadores públicos padronizados das separatas do DOM-SP**, Peter e Guilherme.
+* _Nota Técnica CGM-COLAB-03_ - **Requisitos e especificações formais do Diário Livre**, Andrés?  Em avaliação se alguém terá tempo de redigir.
 
 ----
 
-A seguir os requisitos, pendências ou sumário de conteúdo de cada NT-CGM-COLAB:
+A seguir os requisitos, pendências ou sumário de conteúdo de cada NT:
 
 ## NT01 ##
+... as separatas são partes do DOM-SP que podem ser tratadas e analisadas como conteúdos autốnomos, tais como ''artigos'' de uma revista no padrão [JATS](http://jats.nlm.nih.gov/publishing/tag-library/1.1/element/article.html), mais especificamente os modelos de conteúdo [Indecs](https://en.wikipedia.org/wiki/Indecs_Content_Model) e FRBR ([Functional Requirements for Bibliographic Records](https://en.wikipedia.org/wiki/Functional_Requirements_for_Bibliographic_Records)).
+
+... Na antiga tradição editorial a noção de *reprodução fiel do conteúdo* era aquela "na qual se mantém a mesma composição tipográfica" (Houaiss). Na era digital, o "conteúdo original" não precisa preservar o *layout* ou diagramação originais, mas apenas preservar o conteúdo do original ou "ser obtido da mesma origem". No caso das separatas do Diário Livre, além da ênfase no conceito digital, é importante destacar a relação com o "original": 
+
+* Separatas extraídas do PDF original: por [métodos de ''data scraping''](https://en.wikipedia.org/wiki/Data_scraping) obtém-se o conteúdo original. É como que uma reengenharia do conteúdo (tipicamente obtida por técnicas de conversão de formato ou de [reconstrução por OCR](https://en.wikipedia.org/wiki/Optical_character_recognition)).
+
+* Separatas do Diário Livre: as separatas são obtidas diretamente do *TXT-retranca*, que deu origem à diagramação do PDF. A fonte do conteúdo é a mesma.
 
 ## NT02 ##
+Estrutura de texto proposta inicialmente.
+
+* Conceitos e problema: introdução, 
+  * Desafios na extração de metadados: problema do conjunto incompleto de metadados.
+  * Ampliando universo de uso das URNs LEX nos municípios: problema da ausência de maior detalhamento das especificações LexML, que estariam sendo complementadas com a presente NT.
+  * Métodos e convenções complementares: a identificação de contratos, licitações e concursos é uma coisa nova para o LexML, as estão sendo fixadas (através da Nota Técnica) convenções que regulamentam esse uso.
+
+* Especificações formais:  a URN LEX é uma sintaxe rígida, e como tal requer uma [especificação formal de sintaxe regular](https://en.wikipedia.org/wiki/Regular_expression) 
+  * Sintaxe das URN-LEX das separatas do DOM-SP
+  * PURL do Diário Livre: o endereço (URL) da resolução das URNs precisa ter garantias de persistência, para que se possa utiliza-lo em citações duradouras (ex. link em texto gravado no CD-ROM ou papel).   
+  * URNs simplificadas e compactas: demanda por resolução de sinônimos oficiais (ex. datas das leis e decretos dispensam dia e mês, requerem apenas ano) e identificadores opacos compactos (uso das URNs em QR-code e outras aplicações).
 
 ## NT03 ##
 1) a case de dados com todos os conteúdos "scrapiados" do Diário Oficial, com auxílio da interpretação dada pelas retrancas.
@@ -25,14 +43,16 @@ A seguir os requisitos, pendências ou sumário de conteúdo de cada NT-CGM-COLA
 2) a ferramenta de busca pelos conteúdos da base de dados.
     na espec ... barrar empresa que não use PostgreSQL, mas não barrar empresa que queira usar ElasticSearch ou direto PgSearch no lugar do solr
 
-Não sei se posso ajudar muito nessa nota técnica então. Seria algo como:
-- Fazer em software livre e usar ferramentas software livre (Solr, PostgreSQL
-  etc)
-- Ter URIs para cada artigo
-- Filtragem pelo máximo de metadados
-- Deixar baixar base integral
-- Deixar se inscrever para receber avisos por e-mail quando alguma palavra
-  desejada aparecer nos artigos
+* Requisitos de construção:
+  * licenças livres usando ferramentas de software livre, com curadoria e teste do framework (Solr, PostgreSQL, etc.) 
+
+* Arquitetura: baseada em microserviços de busca  resolução de nomes (URNs, nomes e IDs).
+  * URN-resolver, cada separata com a sua identificação universal e transparente
+
+* Funcionalidades:
+  * Filtragem pelo máximo de metadados
+  * Deixar baixar base integral
+  * Deixar se inscrever para RSS e receber avisos por e-mail quando alguma palavra desejada aparecer nas separatas.
 
 Isso, antigamente chamavam esse seu texto de "functional specification",
   https://en.wikipedia.org/wiki/Functional_specification
