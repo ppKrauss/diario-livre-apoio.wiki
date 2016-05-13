@@ -4,8 +4,8 @@ As _Notas Técnicas CGM-COLAB_ são uma iniciativa conjunta da [CGM-SP](http://w
 
 Por hora estão definidos os seguintes títulos:
 
-* _Nota Técnica CGM-COLAB-01_ - **Caracterização e extração das separatas do DOM-SP**, Peter e Guilherme.
-* _Nota Técnica CGM-COLAB-02_ - **Identificadores públicos padronizados das separatas do DOM-SP**, Peter e Guilherme.
+* [_Nota Técnica CGM-COLAB-01_](https://docs.google.com/document/d/1kU4uW2kf_0O1ABZJMdsk_A5vZrpQzD4_FUvJYSPc05Y/) - **Caracterização e extração das separatas do DOM-SP**, Peter e Guilherme.
+* [_Nota Técnica CGM-COLAB-02_](https://docs.google.com/document/d/1qCepduLR9QpuZZwrwj2Xmengd-H-62HyOzr9l3rRfa0/) - **Identificadores públicos padronizados das separatas do DOM-SP**, Peter e Guilherme.
 * _Nota Técnica CGM-COLAB-03_ - **Requisitos e especificações formais do Diário Livre**, Andrés?  Em avaliação se alguém terá tempo de redigir.
 
 ----
