@@ -8,7 +8,6 @@ Por hora estão definidos os seguintes títulos:
 * [_Nota Técnica CGM-COLAB-02_](https://docs.google.com/document/d/1qCepduLR9QpuZZwrwj2Xmengd-H-62HyOzr9l3rRfa0/) - **Identificadores públicos padronizados das separatas do DOM-SP**, Peter e Guilherme.
 * _Nota Técnica CGM-COLAB-03_ - **Requisitos e especificações formais do Diário Livre**, Andrés?  Em avaliação se alguém terá tempo de redigir.
 
-* [_Nota Técnica CGM-COLAB-04_](https://github.com/ppKrauss/diario-livre-apoio/wiki/Documenta%C3%A7%C3%A3o-oficial-e-subs%C3%ADdios) - **Esboço da Arquitetura do back-end do Portal da Transparência**, coletivo dos participantes da Audiência Pública de 13 de maio.
 
 ----
 
